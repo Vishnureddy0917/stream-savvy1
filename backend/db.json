@@ -1,0 +1,459 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "demo@streamsavvy.com",
+      "password": "demo123",
+      "name": "Demo User",
+      "watchlist": [
+        "1"
+      ]
+    },
+    {
+      "id": "d024",
+      "email": "fxhhfg@jhgsw.com",
+      "password": "111111",
+      "name": "hfhgc",
+      "watchlist": [
+        "3"
+      ]
+    },
+    {
+      "id": "23b4",
+      "email": "vishnu@gmail.com",
+      "password": "11223344",
+      "name": "vishnu",
+      "watchlist": [
+        "1"
+      ]
+    },
+    {
+      "id": "b42f",
+      "email": "bolla@gmail.com",
+      "password": "bolla00",
+      "name": "bharth",
+      "watchlist": [
+        "3",
+        "103"
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "type": "movie",
+      "genre": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "year": 2010,
+      "rating": 8.8,
+      "duration": "2h 28m",
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+      "trailer": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "2",
+      "title": "The Shawshank Redemption",
+      "type": "movie",
+      "genre": [
+        "Drama"
+      ],
+      "year": 1994,
+      "rating": 9.3,
+      "duration": "2h 22m",
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency. A story of hope, friendship, and the resilience of the human spirit.",
+      "director": "Frank Darabont",
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "trailer": "https://www.youtube.com/watch?v=6hB3S9bIaco",
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "type": "movie",
+      "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "year": 2008,
+      "rating": 9,
+      "duration": "2h 32m",
+      "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/hkBaDkMWbLaf8B1lsWsKX7Ew3Xq.jpg",
+      "trailer": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "4",
+      "title": "Interstellar",
+      "type": "movie",
+      "genre": [
+        "Sci-Fi",
+        "Drama",
+        "Adventure"
+      ],
+      "year": 2014,
+      "rating": 8.6,
+      "duration": "2h 49m",
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival. A visually stunning journey through space and time that explores love, sacrifice, and the survival of mankind.",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/xJHokMbljvjADYdit5fK5VQsXEG.jpg",
+      "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "5",
+      "title": "Pulp Fiction",
+      "type": "movie",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "year": 1994,
+      "rating": 8.9,
+      "duration": "2h 34m",
+      "description": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption. A groundbreaking film that redefined modern cinema with its non-linear narrative.",
+      "director": "Quentin Tarantino",
+      "cast": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "trailer": "https://www.youtube.com/watch?v=s7EdQ4FqbhY",
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "6",
+      "title": "The Matrix",
+      "type": "movie",
+      "genre": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "year": 1999,
+      "rating": 8.7,
+      "duration": "2h 16m",
+      "description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers. A revolutionary sci-fi action film that changed cinema forever.",
+      "director": "The Wachowskis",
+      "cast": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/icmmSD4vTTDKOq2vvdulafOGw93.jpg",
+      "trailer": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "7",
+      "title": "Forrest Gump",
+      "type": "movie",
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "year": 1994,
+      "rating": 8.8,
+      "duration": "2h 22m",
+      "description": "The presidencies of Kennedy and Johnson, the Vietnam War, and other historical events unfold from the perspective of an Alabama man with an IQ of 75, whose only desire is to be reunited with his childhood sweetheart.",
+      "director": "Robert Zemeckis",
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/7c9UVPPiTPltouxRVY6N9uUaHDa.jpg",
+      "trailer": "https://www.youtube.com/watch?v=bLvqoHBptjg",
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "8",
+      "title": "Fight Club",
+      "type": "movie",
+      "genre": [
+        "Drama",
+        "Thriller"
+      ],
+      "year": 1999,
+      "rating": 8.8,
+      "duration": "2h 19m",
+      "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more. A dark and twisted tale about consumerism, masculinity, and identity.",
+      "director": "David Fincher",
+      "cast": [
+        "Brad Pitt",
+        "Edward Norton",
+        "Helena Bonham Carter"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
+      "trailer": "https://www.youtube.com/watch?v=qtRKdVHc-cE",
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "9",
+      "title": "The Godfather",
+      "type": "movie",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "year": 1972,
+      "rating": 9.2,
+      "duration": "2h 55m",
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son. An epic tale of family, power, and the American dream gone dark.",
+      "director": "Francis Ford Coppola",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/tmU7GeKVybMWFButWEGl2M4GeiP.jpg",
+      "trailer": "https://www.youtube.com/watch?v=sY1S34973zA",
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "10",
+      "title": "Avatar",
+      "type": "movie",
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Action"
+      ],
+      "year": 2009,
+      "rating": 7.9,
+      "duration": "2h 42m",
+      "description": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home. A visually groundbreaking epic about nature, greed, and belonging.",
+      "director": "James Cameron",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldana",
+        "Sigourney Weaver"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqoKGhPa20.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/o0s4XsEDfDlvit5pDRKjzXR4pp2.jpg",
+      "trailer": "https://www.youtube.com/watch?v=5PSNL1qE6VY",
+      "featured": false,
+      "trending": false
+    }
+  ],
+  "shows": [
+    {
+      "id": "101",
+      "title": "Breaking Bad",
+      "type": "show",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "year": 2008,
+      "rating": 9.5,
+      "seasons": 5,
+      "episodes": 62,
+      "description": "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine in order to secure his family's future. A gripping tale of transformation and moral decay.",
+      "creator": "Vince Gilligan",
+      "cast": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/9faGSFi5jam6pDWGNd0p8JcJgXQ.jpg",
+      "trailer": "https://www.youtube.com/watch?v=HhesaQXLuRY",
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "102",
+      "title": "Stranger Things",
+      "type": "show",
+      "genre": [
+        "Sci-Fi",
+        "Horror",
+        "Drama"
+      ],
+      "year": 2016,
+      "rating": 8.7,
+      "seasons": 4,
+      "episodes": 42,
+      "description": "When a young boy disappears, his mother, a police chief and his friends must confront terrifying supernatural forces in order to get him back. A love letter to 1980s pop culture with heart and horror.",
+      "creator": "The Duffer Brothers",
+      "cast": [
+        "Millie Bobby Brown",
+        "Finn Wolfhard",
+        "Winona Ryder"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+      "trailer": "https://www.youtube.com/watch?v=b9EkMc79ZSU",
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "103",
+      "title": "Game of Thrones",
+      "type": "show",
+      "genre": [
+        "Fantasy",
+        "Drama",
+        "Adventure"
+      ],
+      "year": 2011,
+      "rating": 9.3,
+      "seasons": 8,
+      "episodes": 73,
+      "description": "Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia. An epic fantasy saga of power, betrayal, and dragons.",
+      "creator": "David Benioff & D.B. Weiss",
+      "cast": [
+        "Emilia Clarke",
+        "Peter Dinklage",
+        "Kit Harington"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/suopoADq0k8YZr4dQXcU6pToj6s.jpg",
+      "trailer": "https://www.youtube.com/watch?v=KPLWWIOCOOQ",
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "104",
+      "title": "The Crown",
+      "type": "show",
+      "genre": [
+        "Drama",
+        "Biography",
+        "History"
+      ],
+      "year": 2016,
+      "rating": 8.6,
+      "seasons": 6,
+      "episodes": 60,
+      "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century. An intimate look at the British monarchy.",
+      "creator": "Peter Morgan",
+      "cast": [
+        "Claire Foy",
+        "Olivia Colman",
+        "Imelda Staunton"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/wHJwXNdQZTv8dZXLUlsPYTKqSdG.jpg",
+      "trailer": "https://www.youtube.com/watch?v=JWtnJjn6ng0",
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "105",
+      "title": "The Mandalorian",
+      "type": "show",
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Action"
+      ],
+      "year": 2019,
+      "rating": 8.7,
+      "seasons": 3,
+      "episodes": 24,
+      "description": "The travels of a lone bounty hunter in the outer reaches of the galaxy, far from the authority of the New Republic. A Star Wars story featuring the beloved character Grogu (Baby Yoda).",
+      "creator": "Jon Favreau",
+      "cast": [
+        "Pedro Pascal",
+        "Katee Sackhoff",
+        "Carl Weathers"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w500/eU1i6eHXlzMOlEq0ku1Rzq7Y4wA.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/9ijMGlJKqcslswWUzTEwScm82Gs.jpg",
+      "trailer": "https://www.youtube.com/watch?v=aOC8E8z_ifw",
+      "featured": false,
+      "trending": true
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "name": "Action"
+    },
+    {
+      "id": "2",
+      "name": "Adventure"
+    },
+    {
+      "id": "3",
+      "name": "Sci-Fi"
+    },
+    {
+      "id": "4",
+      "name": "Drama"
+    },
+    {
+      "id": "5",
+      "name": "Romance"
+    },
+    {
+      "id": "6",
+      "name": "Thriller"
+    },
+    {
+      "id": "7",
+      "name": "Horror"
+    },
+    {
+      "id": "8",
+      "name": "Mystery"
+    },
+    {
+      "id": "9",
+      "name": "Fantasy"
+    },
+    {
+      "id": "10",
+      "name": "Crime"
+    }
+  ]
+}
